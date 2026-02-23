@@ -1,0 +1,19 @@
+# venv
+.venv/
+myenv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# outputs / generated
+results/
+*.csv
+*.png
+
+# jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
